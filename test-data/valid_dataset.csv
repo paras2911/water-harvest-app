@@ -1,0 +1,6 @@
+Name,Latitude,Longitude,Annual Rainfall,Land Slope,Soil Permeability,Land Use,Distance to Stream,Population
+Site Alpha,23.10,77.20,920,4,55,8,1.1,400
+Site Beta,22.80,76.60,680,10,30,6,2.8,250
+Site Gamma,23.90,78.10,1050,2,70,9,0.6,500
+Site Delta,22.40,76.20,740,9,38,7,2.3,310
+Site Epsilon,24.20,78.50,860,6,48,8,1.7,360
